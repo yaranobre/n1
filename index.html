@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Carrinho - Protótipo N1 AT1</title>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Protótipo — Carrinho de Compras (N1 AT1)</h1>
+      <div class="muted">Aluno: seu-nome-aqui</div>
+    </header>
+
+    <!-- LOGIN -->
+    <section id="loginSection" class="section">
+      <h2>Entrar</h2>
+      <div class="row">
+        <label for="inUser">Usuário</label>
+        <input id="inUser" type="text" placeholder="ex: aluno" />
+        <label for="inPass">Senha</label>
+        <input id="inPass" type="password" placeholder="ex: 1234" />
+        <button id="btnLogin">Entrar</button>
+        <button id="btnDemo" class="secondary">Demo (preencher)</button>
+      </div>
+      <div id="loginMsg" class="msg" style="display:none"></div>
+      <p class="muted">Use (aluno / 1234) — credencial fixa para o protótipo.</p>
+    </section>
+
+    <!-- APP -->
+    <section id="appSection" class="section" style="display:none">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <h2 style="margin:0">Loja</h2>
+          <div class="muted" id="welcome"></div>
+        </div>
+        <div>
+          <button id="btnLogout" class="secondary">Sair</button>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="row">
+          <input id="searchInput" type="text" placeholder="Pesquisar por nome ou código" style="flex:1" />
+          <button id="btnSearch">Buscar</button>
+          <button id="btnClear" class="secondary">Mostrar todos</button>
+        </div>
+
+        <div id="products" class="products"></div>
+      </div>
+
+      <div class="section">
+        <h3>Seu Carrinho</h3>
+        <div id="cartMsg" class="msg" style="display:none"></div>
+        <div id="cartArea" class="cart"></div>
+        <div style="margin-top:8px">
+          <button id="btnCheckout">Finalizar Compra</button>
+        </div>
+      </div>
+
+      <div id="orderSummary" class="section" style="display:none">
+        <h3>Resumo do Pedido</h3>
+        <div id="summaryContent"></div>
+      </div>
+    </section>
+
+    <footer>
+      <small>Projeto simples: variáveis (let/const/var), arrays, funções e DOM.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
